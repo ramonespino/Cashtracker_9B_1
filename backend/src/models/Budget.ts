@@ -1,0 +1,1 @@
+import { Table, Column, DataType, HasMany, BelongsTo, ForeignKey } from 'sequelize-typescript'
